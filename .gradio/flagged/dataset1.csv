@@ -1,0 +1,2 @@
+Gender (লিঙ্গ),Married? (বিবাহিত),Dependents (নির্ভরশীল),Education (শিক্ষা),Self Employed? (নিজের ব্যবসা),Applicant Income (আপনার আয়),Co-applicant Income (পরিবারের আয়),Loan Amount (লোনের পরিমাণ),Loan Term in Months (মাস),"Credit History (1=ভালো, 0=খারাপ)",Property Area (বাড়ির এলাকা),Prediction Result,timestamp
+Male,No,1,Graduate,Yes,100000,2000,5000,12,1,Urban,Loan Rejected ❌,2026-01-30 23:15:39.464747
